@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>花中拾册 · 화중습책</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700&amp;family=Noto+Serif+KR:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>html,body{margin:0;padding:0;background:#050404;}</style>
+</head>
+<body>
+<div class="hb">
+<img class="hb-bg" src="https://lh3.googleusercontent.com/d/1JBQUUsmhfjSYWljCT3ZDza5_czrdeRvy" alt="">
+<style>
+.hb{position:relative;padding:30px 14px 36px;font-family:'Nanum Myeongjo','Noto Serif KR',serif;background:#050404;overflow:hidden;}
+.hb-bg{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:0;}
+.hb::before{content:'';position:absolute;top:0;left:0;width:100%;height:100%;background:radial-gradient(ellipse at 50% 40%,rgba(5,4,4,.36) 0%,rgba(5,4,4,.68) 50%,rgba(5,4,4,.9) 100%);pointer-events:none;z-index:1;}
+.hb-in{position:relative;z-index:2;max-width:296px;margin:0 auto;}
+.hb input{position:absolute;opacity:0;width:0;height:0;pointer-events:none;}
+.hd{text-align:center;margin-bottom:16px;animation:cvA 2.6s ease-out backwards;}
+@keyframes cvA{0%{opacity:0;transform:scale(1.18);filter:blur(3px)}55%{opacity:1;filter:blur(0)}100%{opacity:1;transform:none}}
+.hd .s{animation:cvB 1.6s ease-out 1.5s backwards;}
+@keyframes cvB{from{opacity:0;transform:translateY(-6px)}to{opacity:1}}
+.nv{animation:cvB 1.4s ease-out 2.4s backwards;}
+.bd{animation:cvC 1.6s ease-out 2.9s backwards;}
+@keyframes cvC{from{opacity:0;transform:translateY(14px)}to{opacity:1}}
+.hb-bg{animation:cvD 3.2s ease-out backwards,drift 46s ease-in-out 3.2s infinite alternate;}
+@keyframes cvD{from{opacity:0;transform:scale(1.3)}to{opacity:1;transform:scale(1.04)}}
+.hd .t{color:#8b1a1a;font-size:16px;letter-spacing:8px;text-shadow:0 0 18px rgba(139,26,26,.6);}
+.hd .s{color:#57493d;font-size:8.5px;letter-spacing:2px;margin-top:7px;line-height:1.85;}
+.nv{display:flex;justify-content:center;gap:3px;margin-bottom:14px;flex-wrap:wrap;}
+.nv label{cursor:pointer;border:1px solid #2a1c1a;color:#5c4a3d;font-size:10px;padding:3px 8px;background:rgba(10,8,8,.75);transition:.3s;}
+.nv label:hover{border-color:#8b1a1a;color:#c0392b;}
+.pg{display:none;}
+#p0:checked~.nv label[for=p0],#p1:checked~.nv label[for=p1],#p2:checked~.nv label[for=p2],#p3:checked~.nv label[for=p3],#p4:checked~.nv label[for=p4],#p5:checked~.nv label[for=p5],#p6:checked~.nv label[for=p6],#p7:checked~.nv label[for=p7],#p8:checked~.nv label[for=p8]{border-color:#8b1a1a;color:#c0392b;background:rgba(30,8,8,.9);}
+#p0:checked~.bd .s0,#p1:checked~.bd .s1,#p2:checked~.bd .s2,#p3:checked~.bd .s3,#p4:checked~.bd .s4,#p5:checked~.bd .s5,#p6:checked~.bd .s6,#p7:checked~.bd .s7,#p8:checked~.bd .s8{display:block;animation:turn .5s ease-out;}
+@keyframes turn{from{opacity:0;transform:translateX(20px) rotateY(-8deg);}to{opacity:1;transform:none;}}
+.sh{position:relative;min-height:450px;box-sizing:border-box;border:1px solid #24170f;background:#12100d;background-image:repeating-linear-gradient(to left,transparent 0,transparent 27px,rgba(0,0,0,.35) 27px,rgba(0,0,0,.35) 28px);padding:14px 11px 11px;box-shadow:0 14px 44px rgba(0,0,0,.92),0 0 0 4px rgba(8,6,6,.55);}
+.sh::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;box-shadow:inset 0 0 45px rgba(0,0,0,.85);}
+.no{color:#4a3d33;font-size:8px;letter-spacing:3px;text-align:center;margin-bottom:9px;}
+.vt{writing-mode:vertical-rl;text-orientation:upright;height:238px;font-size:12.5px;line-height:2.15;letter-spacing:.12em;color:#b3a595;margin:0 auto;}
+.vt label{display:block;cursor:pointer;transition:.3s;}
+.vt label:hover{color:#e8c9a0;text-shadow:0 0 12px rgba(192,57,43,.55);}
+.vt p{margin:0 0 2px;}
+.dim{color:#6b6055;}.dim2{color:#4d453c;}.blk{color:#2b2521;}.red{color:#a3282b;}.red2{color:#c0392b;}
+.trb{position:relative;height:58px;margin-top:10px;pointer-events:none;}
+.tr{display:block;position:absolute;left:0;right:0;top:0;writing-mode:horizontal-tb;background:rgba(8,5,5,.95);border-left:2px solid #8b1a1a;color:#c9b8a4;font-size:10.5px;line-height:1.75;padding:8px 10px;opacity:0;visibility:hidden;transform:translateY(-7px);transition:.35s;}
+.e2 .tr{transition-duration:.42s}
+.e3 .tr{transition-duration:.5s;transition-delay:.06s;filter:blur(.35px);color:#bfae9b}
+.e4 .tr{transition-duration:.58s;transition-delay:.12s;filter:blur(.7px);color:#ab9c8b;letter-spacing:.03em}
+.e5 .tr{transition-duration:.68s;transition-delay:.19s;filter:blur(1.05px);color:#96887a;letter-spacing:.06em}
+.e6 .tr{transition-duration:.8s;transition-delay:.27s;filter:blur(1.5px);color:#82766a;letter-spacing:.09em}
+.e7 .tr{transition-duration:.95s;transition-delay:.36s;filter:blur(2.1px);color:#6e6459;letter-spacing:.12em}
+.e5 .tr,.e6 .tr,.e7 .tr{border-left-color:#5c1111}
+.fn{border-top:1px solid #1c1310;margin-top:4px;padding-top:8px;font-size:8.5px;line-height:1.8;color:#544a41;position:relative;z-index:2;}
+.fn b{color:#7a6659;font-weight:normal;}
+.cvr{display:block;height:450px;cursor:pointer;background:#0e0a09;background-image:repeating-linear-gradient(90deg,transparent 0,transparent 6px,rgba(255,255,255,.012) 6px,rgba(255,255,255,.012) 7px);border:1px solid #2a1a16;box-shadow:0 14px 44px rgba(0,0,0,.94),inset 0 0 90px rgba(0,0,0,.9);position:relative;transition:.5s;}
+.cvr:hover{border-color:#3d2a24;}
+.cvr-in{position:absolute;top:0;left:0;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;}
+.slip{padding:0;}
+.slip span{writing-mode:vertical-rl;text-orientation:upright;color:#c4b3a0;font-size:21px;letter-spacing:.34em;text-shadow:0 0 16px rgba(0,0,0,.9);}
+
+.op{position:absolute;bottom:26px;left:0;right:0;text-align:center;color:#5c4a3d;font-size:8.5px;letter-spacing:5px;animation:bre 3.4s ease-in-out infinite;}
+.cvr:hover .op{color:#8a7767;}
+.cp{text-align:center;color:#3a322c;font-size:8.5px;letter-spacing:2px;margin-top:14px;line-height:1.85;}
+.e3 .vt{animation:fl 7s infinite;}
+.e4 .vt{animation:fl 5s infinite;}
+.e5 .vt{animation:fl 3.6s infinite;}
+.e6 .vt{animation:fl 2.6s infinite;}
+.e7 .vt{animation:fl 1.7s infinite;}
+@keyframes fl{0%,100%{opacity:1}42%{opacity:1}47%{opacity:.72}49%{opacity:1}71%{opacity:1}74%{opacity:.55}76%{opacity:1}}
+.e4 .sh::after,.e5 .sh::after,.e6 .sh::after,.e7 .sh::after{animation:br 6s ease-in-out infinite;}
+@keyframes br{0%,100%{box-shadow:inset 0 0 45px rgba(0,0,0,.85)}50%{box-shadow:inset 0 0 110px rgba(60,4,4,.92)}}
+.e5 .blk,.e6 .blk,.e7 .blk{animation:cr 4s ease-in-out infinite;}
+@keyframes cr{0%,100%{letter-spacing:.06em;opacity:.85}50%{letter-spacing:.18em;opacity:.5}}
+.e6 .red2,.e7 .red{animation:bl 3s ease-in-out infinite;}
+@keyframes bl{0%,100%{text-shadow:none}50%{text-shadow:0 0 15px rgba(192,57,43,.85),0 0 28px rgba(139,26,26,.6)}}
+.sh{animation:sway 16s ease-in-out infinite;}
+@keyframes sway{0%,100%{transform:rotate(0deg)}50%{transform:rotate(.12deg)}}
+.e3 .vt p{animation:jt 5s ease-in-out infinite;}
+.e4 .vt p{animation:jt 3.4s ease-in-out infinite;}
+.e5 .vt p{animation:jt2 2.4s ease-in-out infinite;}
+.e6 .vt p{animation:jt2 1.5s ease-in-out infinite;}
+.e7 .vt p{animation:jt3 .9s ease-in-out infinite;}
+.vt label:nth-child(1) p{animation-delay:0s}
+.vt label:nth-child(2) p{animation-delay:-.4s}
+.vt label:nth-child(3) p{animation-delay:-.9s}
+.vt label:nth-child(4) p{animation-delay:-1.3s}
+.vt label:nth-child(5) p{animation-delay:-1.8s}
+@keyframes jt{0%,100%{transform:translate(0,0)}50%{transform:translate(.7px,-.6px)}}
+@keyframes jt2{0%,100%{transform:translate(0,0) rotate(0)}30%{transform:translate(-1.2px,.8px) rotate(-.4deg)}65%{transform:translate(1.1px,-.9px) rotate(.5deg)}}
+@keyframes jt3{0%,100%{transform:translate(0,0) rotate(0) skewY(0)}18%{transform:translate(-2px,1.4px) rotate(-.9deg) skewY(.6deg)}42%{transform:translate(1.8px,-1.2px) rotate(1deg) skewY(-.7deg)}68%{transform:translate(-1.4px,-.8px) rotate(-.6deg)}86%{transform:translate(1.6px,1px) rotate(.7deg) skewY(.5deg)}}
+@keyframes sk{0%,100%{transform:none}48%{transform:translateX(-1.5px)}52%{transform:translateX(1.5px)}}
+
+.rv{padding:0;height:450px;min-height:450px;overflow:hidden;}
+.lay{position:absolute;top:0;left:0;width:100%;height:100%;}
+.flw{z-index:3;cursor:pointer;transition:opacity 1.1s ease,transform 1.6s ease;}
+.flw img,.tsu img{width:100%;height:100%;object-fit:cover;display:block;}
+.flw img{animation:pulse 6s ease-in-out infinite;}
+@keyframes pulse{0%,100%{transform:scale(1);filter:brightness(.9)}50%{transform:scale(1.04);filter:brightness(1.05)}}
+.hint{position:absolute;left:0;right:0;bottom:18px;text-align:center;color:#c9b8a4;font-size:9px;letter-spacing:5px;text-shadow:0 0 12px #000,0 2px 6px #000;animation:bre 3.4s ease-in-out infinite;}
+@keyframes bre{0%,100%{opacity:.3}50%{opacity:.95}}
+.mist{z-index:4;pointer-events:none;background:radial-gradient(ellipse at 50% 100%,rgba(170,25,25,.6) 0%,rgba(90,10,12,.45) 45%,rgba(10,4,4,0) 80%);opacity:0;transform:translateY(100%);}
+.tsu{z-index:2;opacity:0;visibility:hidden;cursor:pointer;}
+.tsu::after{content:'';position:absolute;top:0;left:0;width:100%;height:100%;box-shadow:inset 0 0 70px rgba(0,0,0,.8);pointer-events:none;}
+.nmbox{position:absolute;left:0;right:0;bottom:16px;text-align:center;z-index:3;pointer-events:none;opacity:0;visibility:hidden;transform:translateY(10px);transition:opacity .7s ease,transform .7s ease,visibility .7s;}
+.nmbox .nm{color:#c0392b;font-size:16px;letter-spacing:9px;text-shadow:0 0 16px #000,0 0 26px rgba(139,26,26,.8);}
+.nmbox .rd{color:#9d8b7d;font-size:8px;letter-spacing:4px;margin-top:5px;text-shadow:0 1px 5px #000;}
+.txt{position:absolute;left:0;right:0;bottom:0;z-index:5;background:linear-gradient(to top,rgba(6,4,4,.97) 60%,rgba(6,4,4,.75) 85%,rgba(6,4,4,0) 100%);padding:30px 14px 16px;color:#b3a595;font-size:9.5px;line-height:2.1;text-align:center;opacity:0;visibility:hidden;transform:translateY(12px);transition:.6s;pointer-events:none;}
+.txt em{color:#c0392b;font-style:normal;}
+#rv:checked~.flw{opacity:0;transform:scale(1.12);pointer-events:none;}
+#rv:checked~.mist{animation:rise 2.6s ease-out forwards;}
+@keyframes rise{0%{transform:translateY(100%);opacity:0}25%{opacity:1}60%{transform:translateY(0);opacity:1}100%{transform:translateY(0);opacity:0}}
+#rv:checked~.tsu{visibility:visible;animation:emerge 1.6s ease-out 1.2s forwards;}
+@keyframes emerge{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+#rv2:checked~.txt{opacity:1;visibility:visible;transform:translateY(0);}
+#rv:checked~.nmbox{opacity:1;visibility:visible;transform:translateY(0);transition-delay:2.5s;}
+#rv2:checked~.nmbox{opacity:0;visibility:hidden;transform:translateY(10px);transition-delay:0s;}
+
+@keyframes drift{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.14) translate(-1.5%,-2%)}}
+.hd .t{animation:glow 5.5s ease-in-out infinite;}
+@keyframes glow{0%,100%{text-shadow:0 0 12px rgba(139,26,26,.4)}50%{text-shadow:0 0 26px rgba(192,57,43,.85),0 0 44px rgba(139,26,26,.5)}}
+.vt label{animation:lin .9s ease-out backwards;}
+.vt label:nth-child(1){animation-delay:.35s}.vt label:nth-child(2){animation-delay:.55s}.vt label:nth-child(3){animation-delay:.75s}.vt label:nth-child(4){animation-delay:.95s}.vt label:nth-child(5){animation-delay:1.15s}
+@keyframes lin{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+.amb{position:absolute;top:0;left:0;width:100%;height:100%;z-index:9;pointer-events:none;opacity:0;transition:opacity 1.6s ease;background:radial-gradient(ellipse at 50% 100%,rgba(150,18,18,.3) 0%,rgba(90,8,10,.14) 45%,transparent 78%);}
+#p5:checked~.amb{opacity:.5}#p6:checked~.amb{opacity:.8}#p7:checked~.amb{opacity:1;animation:amb 5s ease-in-out infinite}
+@keyframes amb{0%,100%{opacity:.75}50%{opacity:1}}
+.txt p{margin:0;opacity:0;}
+.txt p.gap{margin-top:12px;}
+#rv2:checked~.txt p{animation:say .9s ease-out forwards;}
+#rv2:checked~.txt p:nth-child(1){animation-delay:.2s}#rv2:checked~.txt p:nth-child(2){animation-delay:1.1s}#rv2:checked~.txt p:nth-child(3){animation-delay:2s}#rv2:checked~.txt p:nth-child(4){animation-delay:3.1s}#rv2:checked~.txt p:nth-child(5){animation-delay:4s}
+@keyframes say{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.nv label{position:relative;overflow:hidden;}
+@media(prefers-reduced-motion:reduce){.hb *{animation:none!important}.txt p{opacity:1}#rv:checked~.tsu{opacity:1;visibility:visible}}
+</style>
+
+<div class="hb-in">
+<input type="radio" name="hb" id="p0" checked><input type="radio" name="hb" id="p1"><input type="radio" name="hb" id="p2"><input type="radio" name="hb" id="p3"><input type="radio" name="hb" id="p4"><input type="radio" name="hb" id="p5"><input type="radio" name="hb" id="p6"><input type="radio" name="hb" id="p7"><input type="radio" name="hb" id="p8">
+
+<div class="amb"></div>
+
+<div class="hd">
+<div class="t">花中拾册</div>
+<div class="s">화중습책 · 꽃 속에서 주운 책<br>筆者未詳 · 落帙</div>
+</div>
+
+<div class="nv">
+<label for="p0">序</label><label for="p1">一</label><label for="p2">二</label><label for="p3">三</label><label for="p4">四</label><label for="p5">五</label><label for="p6">六</label><label for="p7">七</label><label for="p8">八</label>
+</div>
+
+<div class="bd">
+
+<div class="pg s0"><label for="p1" class="cvr">
+<div class="cvr-in">
+<div class="slip"><span>花中拾册</span></div>
+<div class="op">펼 칠 것</div>
+</div>
+</label></div>
+
+<div class="pg s1 e1"><div class="sh">
+<input type="radio" name="r1" id="a11"><input type="radio" name="r1" id="a12"><input type="radio" name="r1" id="a13"><input type="radio" name="r1" id="a14"><input type="radio" name="r1" id="a15">
+<div class="no">第 一 葉</div>
+<div class="vt">
+<label for="a11"><p>乙亥之秋 入西山採藥</p></label>
+<label for="a12"><p>三日而不返 路盡於花</p></label>
+<label for="a13"><p>花色如血 無葉無莖</p></label>
+<label for="a14"><p>履之無聲 拔之復生</p></label>
+<label for="a15"><p class="dim">回首則來路已無</p></label>
+</div>
+<div class="trb">
+<span class="tr t11">을해년 가을, 서산에 들어 약초를 캤다.</span>
+<span class="tr t12">사흘이 지나도 돌아오지 못하였고, 길은 꽃에서 끊겼다.</span>
+<span class="tr t13">꽃빛이 피와 같았으며, 잎도 줄기도 없었다.</span>
+<span class="tr t14">밟아도 소리가 나지 않았고, 뽑아도 다시 자라났다.</span>
+<span class="tr t15">고개를 돌리니 지나온 길이 이미 없었다.</span>
+</div>
+<div class="fn"><b>乙亥(을해)</b> 어느 해인지 알 수 없다 · 글자를 누르면 새김이 드러난다</div>
+</div></div>
+
+<div class="pg s2 e2"><div class="sh">
+<input type="radio" name="r2" id="a21"><input type="radio" name="r2" id="a22"><input type="radio" name="r2" id="a23"><input type="radio" name="r2" id="a24"><input type="radio" name="r2" id="a25">
+<div class="no">第 二 葉</div>
+<div class="vt">
+<label for="a21"><p>花盡處有宅 黑瓦朱柱</p></label>
+<label for="a22"><p>中庭有池 池上月白</p></label>
+<label for="a23"><p class="red">水中之月獨赤</p></label>
+<label for="a24"><p>廊下有人 執長煙管</p></label>
+<label for="a25"><p class="dim">不知其人 亦不知其非人</p></label>
+</div>
+<div class="trb">
+<span class="tr t21">꽃이 다한 곳에 집이 있었다. 검은 기와에 붉은 기둥이었다.</span>
+<span class="tr t22">뜰 가운데 못이 있고, 못 위의 달은 희었다.</span>
+<span class="tr t23">물에 비친 달만이 홀로 붉었다.</span>
+<span class="tr t24">마루 아래 사람이 있어, 긴 담뱃대를 물고 있었다.</span>
+<span class="tr t25">사람인지 알 수 없었고, 사람이 아닌지도 알 수 없었다.</span>
+</div>
+<div class="fn"><b>黑瓦朱柱(흑와주주)</b> 검은 기와와 붉은 기둥 · <b>煙管(연관)</b> 담뱃대</div>
+</div></div>
+
+<div class="pg s3 e3"><div class="sh">
+<input type="radio" name="r3" id="a31"><input type="radio" name="r3" id="a32"><input type="radio" name="r3" id="a33"><input type="radio" name="r3" id="a34"><input type="radio" name="r3" id="a35">
+<div class="no">第 三 葉</div>
+<div class="vt">
+<label for="a31"><p>其人見我 不驚不問</p></label>
+<label for="a32"><p class="red2">但曰 迷者乎 尋者乎</p></label>
+<label for="a33"><p>命侍者進茶 盞已二</p></label>
+<label for="a34"><p>侍者無面 以紙覆目</p></label>
+<label for="a35"><p class="dim">行而無影 立而無息</p></label>
+</div>
+<div class="trb">
+<span class="tr t31">그가 나를 보았으나 놀라지도 묻지도 않았다.</span>
+<span class="tr t32">다만 이르기를, 길을 잃은 자인가 찾은 자인가.</span>
+<span class="tr t33">시자에게 차를 내오라 하니, 잔은 이미 둘이 놓여 있었다.</span>
+<span class="tr t34">시자는 얼굴이 없고 종이로 눈을 덮고 있었다.</span>
+<span class="tr t35">걸어도 그림자가 없고, 서 있어도 숨소리가 없었다.</span>
+</div>
+<div class="fn"><b>侍者(시자)</b> 시중드는 자 · <b>盞已二(잔이이)</b> 잔은 이미 둘이었다</div>
+</div></div>
+
+<div class="pg s4 e4"><div class="sh">
+<input type="radio" name="r4" id="a41"><input type="radio" name="r4" id="a42"><input type="radio" name="r4" id="a43"><input type="radio" name="r4" id="a44"><input type="radio" name="r4" id="a45">
+<div class="no">第 四 葉</div>
+<div class="vt">
+<label for="a41"><p>留三日 不覺飢</p></label>
+<label for="a42"><p>茶甚甘 不知何物</p></label>
+<label for="a43"><p class="dim">夜夜聞水聲 而池無風</p></label>
+<label for="a44"><p class="blk">▨▨▨▨ 唯煙益濃</p></label>
+<label for="a45"><p class="red">花已及膝</p></label>
+</div>
+<div class="trb">
+<span class="tr t41">사흘을 머물렀으나 배고픔을 느끼지 못하였다.</span>
+<span class="tr t42">차가 몹시 달았으나 무엇인지 알지 못하였다.</span>
+<span class="tr t43">밤마다 물소리를 들었으나 못에는 바람이 없었다.</span>
+<span class="tr t44">▨▨▨▨ 오직 연기만이 더욱 짙어졌다.</span>
+<span class="tr t45">꽃이 이미 무릎에 닿았다.</span>
+</div>
+<div class="fn">▨ 표시는 판독할 수 없는 글자 · 이 엽부터 먹이 번진 자리가 많다</div>
+</div></div>
+
+<div class="pg s5 e5"><div class="sh">
+<input type="radio" name="r5" id="a51"><input type="radio" name="r5" id="a52"><input type="radio" name="r5" id="a53"><input type="radio" name="r5" id="a54"><input type="radio" name="r5" id="a55">
+<div class="no">第 五 葉</div>
+<div class="vt">
+<label for="a51"><p class="dim">日夜不分 燈不燃</p></label>
+<label for="a52"><p class="blk">▨▨▨ 余之影漸薄</p></label>
+<label for="a53"><p class="dim">呼吸之間 有花香</p></label>
+<label for="a54"><p class="red">其人近我 而我不退</p></label>
+<label for="a55"><p class="blk">▨▨▨▨▨ 不欲退</p></label>
+</div>
+<div class="trb">
+<span class="tr t51">낮과 밤이 나뉘지 않았고 등에 불이 붙지 않았다.</span>
+<span class="tr t52">▨▨▨ 내 그림자가 점점 옅어졌다.</span>
+<span class="tr t53">숨을 쉬는 사이사이 꽃 향이 있었다.</span>
+<span class="tr t54">그가 다가왔으나 나는 물러서지 않았다.</span>
+<span class="tr t55">▨▨▨▨▨ 물러서고 싶지 않았다.</span>
+</div>
+<div class="fn"><b>余之影漸薄(여지영점박)</b> 내 그림자가 점점 옅어짐 · 필획이 눈에 띄게 흐트러진다</div>
+</div></div>
+
+<div class="pg s6 e6"><div class="sh">
+<input type="radio" name="r6" id="a61"><input type="radio" name="r6" id="a62"><input type="radio" name="r6" id="a63"><input type="radio" name="r6" id="a64"><input type="radio" name="r6" id="a65">
+<div class="no">第 六 葉</div>
+<div class="vt">
+<label for="a61"><p class="blk">▨▨▨ 鏡中無余</p></label>
+<label for="a62"><p class="blk">▨▨▨▨▨▨▨▨</p></label>
+<label for="a63"><p class="red2">花已及胸</p></label>
+<label for="a64"><p class="dim2">甘 甚甘</p></label>
+<label for="a65"><p class="dim2">彼豈非我 我豈非花</p></label>
+</div>
+<div class="trb">
+<span class="tr t61">▨▨▨ 거울 속에 내가 없었다.</span>
+<span class="tr t62">판독할 수 없다.</span>
+<span class="tr t63">꽃이 이미 가슴에 닿았다.</span>
+<span class="tr t64">달다. 몹시 달다.</span>
+<span class="tr t65">저것이 어찌 내가 아니며, 내가 어찌 꽃이 아니겠는가.</span>
+</div>
+<div class="fn">이 엽에 이르러 문장이 무너지고 같은 글자가 거듭된다</div>
+</div></div>
+
+<div class="pg s7 e7"><div class="sh">
+<input type="radio" name="r7" id="a71"><input type="radio" name="r7" id="a72"><input type="radio" name="r7" id="a73"><input type="radio" name="r7" id="a74">
+<div class="no">第 七 葉</div>
+<div class="vt">
+<label for="a71"><p class="red">花 花 花</p></label>
+<label for="a72"><p class="blk">▨▨▨▨▨▨▨▨▨▨▨</p></label>
+<label for="a73"><p class="dim2">甘</p></label>
+<label for="a74"><p class="blk">▨▨▨▨▨▨▨▨▨▨▨▨▨</p></label>
+</div>
+<div class="trb">
+<span class="tr t71">꽃. 꽃. 꽃.</span>
+<span class="tr t72">판독할 수 없다.</span>
+<span class="tr t73">달다.</span>
+<span class="tr t74">판독할 수 없다.</span>
+</div>
+<div class="fn">여기까지가 원 필체이다. 이하는 먹과 필획이 전혀 다르다.<br><br><span style="color:#7a6659;">此册拾於花中 筆者不明 屍亦不存 唯花而已</span><br>이 책은 꽃 속에서 주웠다. 쓴 이를 알 수 없고 주검 또한 남아 있지 않다. 오직 꽃뿐이었다.</div>
+</div></div>
+
+<div class="pg s8"><div class="sh rv">
+<input type="checkbox" id="rv"><input type="checkbox" id="rv2">
+<label for="rv" class="lay flw">
+<img src="https://lh3.googleusercontent.com/d/1YUjfKq1ZW7Av7WMbJE3tIaa5wu1O5s4C" alt="">
+<span class="hint">꽃 을 꺾 을 것</span>
+</label>
+<div class="lay mist"></div>
+<label for="rv2" class="lay tsu">
+<img src="https://lh3.googleusercontent.com/d/1AXXTPHRePvtwEyfFtl-hFMPwKrRL-oPf" alt="">
+</label>
+<div class="nmbox"><div class="nm">辭夜</div><div class="rd">츠 예</div></div>
+<div class="txt">
+<p>…이 몸의 것을 뒤적이고 있었나.</p>
+<p>그 책은 나도 읽어보았다네. 잘도 적었더군.</p>
+<p>다만 마지막 몇 장이 아까웠지. <em>가장 좋은 대목이었는데.</em></p>
+<p class="gap">그래, 그대는 어느 쪽인가.</p>
+<p><em>길을 잃은 자인가, 찾은 자인가.</em></p>
+</div>
+</div></div>
+
+</div>
+
+<div class="cp">葉을 눌러 넘기고, 글자를 눌러 새김을 볼 것</div>
+</div>
+</div>
+
+<style>
+#a11:checked~.trb .t11,#a12:checked~.trb .t12,#a13:checked~.trb .t13,#a14:checked~.trb .t14,#a15:checked~.trb .t15,
+#a21:checked~.trb .t21,#a22:checked~.trb .t22,#a23:checked~.trb .t23,#a24:checked~.trb .t24,#a25:checked~.trb .t25,
+#a31:checked~.trb .t31,#a32:checked~.trb .t32,#a33:checked~.trb .t33,#a34:checked~.trb .t34,#a35:checked~.trb .t35,
+#a41:checked~.trb .t41,#a42:checked~.trb .t42,#a43:checked~.trb .t43,#a44:checked~.trb .t44,#a45:checked~.trb .t45,
+#a51:checked~.trb .t51,#a52:checked~.trb .t52,#a53:checked~.trb .t53,#a54:checked~.trb .t54,#a55:checked~.trb .t55,
+#a61:checked~.trb .t61,#a62:checked~.trb .t62,#a63:checked~.trb .t63,#a64:checked~.trb .t64,#a65:checked~.trb .t65,
+#a71:checked~.trb .t71,#a72:checked~.trb .t72,#a73:checked~.trb .t73,#a74:checked~.trb .t74
+{opacity:1;visibility:visible;transform:translateY(0);}
+</style>
+</body>
+</html>
